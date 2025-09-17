@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+
+<!-- Define o idioma como inglês (pode mudar para "pt-BR" se preferir) -->
+<html lang="en">
+
+  <head>
+    <!-- Define a codificação de caracteres para UTF-8 -->
+    <meta charset="UTF-8" />
+
+    <!-- Garante responsividade em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Título da aba no navegador -->
+    <title>Document</title>
+
+    <!-- Link para o arquivo de estilo externo -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!-- Área principal do conteúdo -->
+    <main>
+      <!-- Título da página -->
+      <h1>Ficha de Informações</h1>
+
+      <!-- Subtítulo ou título secundário -->
+      <h1>Cadastro do Novo Funcionario</h1>
+
+      <!-- Div onde os dados do funcionário serão mostrados (mas não está sendo usada com JS ainda) -->
+      <div class="ficha_1"></div>
+      <div class="ficha_2"></div>
+    </main>
+
+<script>
+// coleta dos objetos
+const fichanovofuncionario = {
+  // Nome do funcionário
+  Nome: window.prompt("Nome do funcionário"),
+
+  // Idade convertida de string para número inteiro
+  idade: Number.parseInt(window.prompt("Idade do funcionário em anos")),
+
+  // Endereço do funcionário (objeto dentro do objeto)
+  endereco: {
+    rua: window.prompt("Rua"),
+    numero: Number.parseInt(window.prompt("Número da residência")),
+    bairro: window.prompt("Bairro"),
+    cidade: window.prompt("Cidade"),
+    cep: window.prompt("CEP")
+  }, 
+
+  // Telefones do funcionário
+  telefones: {
+    telefoncontato: window.prompt("Digite seu número com o DDD"),
+    telefoneemergencia: window.prompt("Telefone de emergência com DDD")
+  }
+}
+
+// Mostrando o objeto na tela usando document.write
+document.write("Nome: " + fichanovofuncionario.Nome + "<br>");
+document.write("Idade: " + fichanovofuncionario.idade + "<br>");
+document.write("Rua: " + fichanovofuncionario.endereco.rua + "<br>");
+document.write("Número: " + fichanovofuncionario.endereco.numero + "<br>");
+document.write("Bairro: " + fichanovofuncionario.endereco.bairro + "<br>");
+document.write("Cidade: " + fichanovofuncionario.endereco.cidade + "<br>");
+document.write("CEP: " + fichanovofuncionario.endereco.cep + "<br>");
+document.write("Telefone: " + fichanovofuncionario.telefones.telefoncontato + "<br>");
+document.write("Telefone de Emergência: " + fichanovofuncionario.telefones.telefoneemergencia + "<br><br><br><br>");
+
+// Verifica se o funcionário já tem 50 anos ou mais
+if (fichanovofuncionario.idade - 50 >= 0) {
+  // Mostra mensagem de férias bônus
+  document.write("Esse Ano você ganha férias");
+} else {
+  // Calcula quantos anos faltam para atingir 50
+  var falta = 50 - fichanovofuncionario.idade;
+
+  // Mostra quantos anos faltam para férias bônus
+  document.write("Faltam " + falta + " anos para sua férias bônus");
+}
+</script>
+
+  </body>
+</html>

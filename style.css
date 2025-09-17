@@ -1,0 +1,46 @@
+/* Remove todas as margens padrão do body */
+body {
+  margin: 0;
+
+  /* Define uma cor de fundo clara (bege) para a página */
+  background-color: #fbe9cd;
+}
+
+/* Estilização da primeira ficha (ficha_1) */
+.ficha_1 {
+  /* Posiciona o elemento de forma absoluta na página */
+  position: absolute;
+
+  /* Define a largura da ficha como 300 pixels */
+  width: 300px;
+
+  /* Define a altura da ficha como 180 pixels */
+  height: 180px;
+
+  /* Adiciona uma borda preta sólida ao redor */
+  border: solid black;
+
+  /* Move a ficha 7 pixels para a esquerda (em relação ao ponto de origem) */
+  margin-left: -7px;
+}
+
+/* Estilização da segunda ficha (ficha_2) */
+.ficha_2 {
+  /* Posiciona o elemento de forma absoluta na página */
+  position: absolute;
+
+  /* Define a largura da ficha como 300 pixels */
+  width: 300px;
+
+  /* Define a altura da ficha como 50 pixels */
+  height: 50px;
+
+  /* Adiciona uma borda preta sólida ao redor */
+  border: solid black;
+
+  /* Move a ficha 7 pixels para a esquerda */
+  margin-left: -7px;
+
+  /* Move a ficha 200 pixels para baixo a partir do topo */
+  margin-top: 200px;
+}
